@@ -1,0 +1,18 @@
+# Videos and model weights (large; download or generate locally)
+*.mp4
+*.avi
+*.mov
+*.pt
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
